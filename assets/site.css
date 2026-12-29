@@ -1,0 +1,62 @@
+@font-face{font-family:"Space Grotesk";font-weight:500;font-display:swap;src:url(space-grotesk-500.woff2) format("woff2")}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:swap;src:url(space-grotesk-700.woff2) format("woff2")}
+:root{--ink:#13141d;--cream:#f1ede5;--slate:#8e94ad;--amber:#fbb74c;--lime:#bef29f;--plum:#410751;--gutter:clamp(22px,6vw,88px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--cream);font:500 18px/1.6 "Space Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--amber);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--amber);outline-offset:4px}
+h1,h2,h3{line-height:1.05;letter-spacing:-.025em;margin:0;text-wrap:balance}
+p{margin:0}
+.brand{display:inline-flex;align-items:center;gap:12px;color:var(--cream);text-decoration:none;font-size:22px;letter-spacing:-.02em}
+.brand img{width:34px;height:34px}
+.brand b{font-weight:700}
+
+.hero{position:relative;overflow:hidden;min-height:min(760px,92vh);padding:32px var(--gutter) 72px;display:flex;flex-direction:column}
+.hero .shape{position:absolute;right:-9vw;top:50%;width:min(58vw,860px);transform:translateY(-50%)}
+.hero .words{position:relative;margin:auto 0;max-width:min(620px,43vw);padding-top:48px}
+.hero h1{font-size:clamp(52px,8vw,116px)}
+.hero p{margin-top:28px;font-size:clamp(19px,1.7vw,23px);line-height:1.5;max-width:25em}
+
+.game{display:grid;grid-template-columns:1fr 1fr;color:var(--plum)}
+.game .about{background:var(--lime);padding:clamp(64px,9vw,128px) var(--gutter);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.game h2{font-size:clamp(46px,6vw,84px)}
+.game .hook{margin-top:26px;font-weight:700;font-size:clamp(20px,1.9vw,25px);line-height:1.35}
+.game .more{margin-top:14px;max-width:30em}
+.play{display:inline-block;margin-top:34px;padding:16px 26px;background:var(--plum);color:var(--lime);font-weight:700;text-decoration:none;border-radius:6px}
+.play:hover{background:#5a1470}
+.game a:focus-visible{outline-color:var(--plum)}
+.game .policy{margin-top:20px;color:var(--plum);font-size:16px}
+.game .screens{background:var(--plum);display:flex;justify-content:center;align-items:center;gap:clamp(26px,3vw,44px);padding:clamp(56px,6vw,88px) clamp(20px,3vw,48px)}
+.game .screens img{display:block;width:calc(50% - 22px);max-width:270px;height:auto;border-radius:26px;box-shadow:0 0 0 7px #0a0a0d}
+.game .screens img:first-child{transform:translateY(-22px)}
+.game .screens img:last-child{transform:translateY(22px)}
+
+.next{padding:clamp(72px,9vw,128px) var(--gutter)}
+.next h2{font-size:clamp(38px,5vw,68px)}
+.next .lead{margin-top:18px;max-width:32em;font-size:20px}
+.hints{list-style:none;margin:52px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.hints svg{display:block;width:100%;height:auto}
+.hints p{margin-top:18px;max-width:22em;padding-right:12px}
+
+footer{padding:56px var(--gutter);border-top:1px solid #343746;display:flex;flex-wrap:wrap;gap:36px 64px;justify-content:space-between;align-items:flex-end}
+footer h2{font-size:30px;margin-bottom:10px}
+footer .mail{font-size:20px}
+footer small{display:block;color:#a9aec4;font-size:15px;line-height:1.6}
+
+/* Plain reading pages, such as privacy policies */
+.page{max-width:760px;margin:0 auto;padding:32px 22px 72px}
+.page h1{font-size:clamp(34px,6vw,52px);margin:52px 0 12px}
+.page h2{font-size:23px;margin:40px 0 8px;color:var(--amber)}
+.page .sub{color:#a9aec4;margin-bottom:26px}
+.page a{overflow-wrap:anywhere}
+.page footer{padding:28px 0 0;margin-top:56px;color:#a9aec4;font-size:15px}
+
+@media(max-width:1000px){.hints{grid-template-columns:1fr 1fr;gap:36px 18px}}
+@media(max-width:900px){
+.hero{min-height:0;padding-bottom:0}
+.hero .words{margin:0;max-width:none;padding-top:56px}
+.hero .shape{position:static;transform:none;width:118%;max-width:none;margin:48px 0 -46% 8%}
+.game{grid-template-columns:1fr}
+.game .screens img{border-radius:18px;box-shadow:0 0 0 5px #0a0a0d}
+}
+@media(max-width:480px){.hints{gap:32px 14px}.hints p{font-size:16px;line-height:1.45;padding-right:0}}
